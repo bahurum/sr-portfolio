@@ -10,7 +10,7 @@ In-depth experience with DeFi protocols on EVM chains, in particular: AMM, lendi
 
 Background in aerospace engineering and numerical simulation.
 
-For audits, security reviews: contact me on [Discord](https://discordapp.com/users/830440946482413628) or on [X](https://x.com/bahurum).
+For audits, security reviews or else: contact me on [Discord](https://discordapp.com/users/830440946482413628) or on [X](https://x.com/bahurum).
 
 
 ## Bug Bounties
